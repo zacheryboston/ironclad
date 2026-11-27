@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://ironclad-services.com"),
+  metadataBase: new URL("https://ironclad.zacheryboston.workers.dev"),
   title: "Ironclad Protective Services | Nashville, TN",
   description: "Proactive security solutions for the people, places, and moments that matter.",
   openGraph: {
