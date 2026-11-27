@@ -6,3 +6,4 @@ node_modules
 .vinext/
 .cloudflare/
 .dev.vars
+.env.local
