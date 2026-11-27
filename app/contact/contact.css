@@ -1,0 +1,16 @@
+.contact-page{min-height:100vh;background:var(--cream)}
+.contact-hero{background:var(--navy);color:#fff}
+.contact-title{padding:clamp(90px,12vw,170px) clamp(24px,12vw,180px) clamp(75px,9vw,125px);max-width:980px}
+.contact-title h1{margin-bottom:22px}
+.contact-title p{max-width:600px;color:#c7d8dc;font-size:18px;line-height:1.6}
+.contact-section{padding:clamp(70px,10vw,135px) clamp(24px,12vw,180px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(45px,9vw,140px)}
+.contact-section h2{font-size:clamp(38px,4.3vw,65px)}
+.contact-section>div>p{color:#536974;line-height:1.65;max-width:380px}
+.contact-form{display:grid;gap:22px}
+.contact-form label{display:grid;gap:9px;font:600 12px 'DM Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
+.contact-form input,.contact-form textarea{width:100%;border:1px solid rgba(9,43,61,.32);border-radius:0;background:#fff;color:var(--ink);font:400 16px 'DM Sans',sans-serif;padding:14px 16px}
+.contact-form input:focus,.contact-form textarea:focus{outline:2px solid var(--blue);outline-offset:2px}
+.contact-form textarea{min-height:170px;resize:vertical}
+.contact-form .button{border:0;justify-self:start;cursor:pointer}
+.form-status{margin:0;color:#176d8c;font-size:15px;line-height:1.5}
+@media(max-width:800px){.contact-title{padding:105px 25px 75px}.contact-section{grid-template-columns:1fr;padding:70px 25px;gap:35px}}

@@ -1,0 +1,7 @@
+.noteTrack{position:absolute;inset:0;animation:orbit 24s linear infinite}
+.noteTrack :global(.hero-note){top:-2%;left:50%;right:auto;bottom:auto;transform:translateX(-50%);white-space:nowrap;animation:counterOrbit 24s linear infinite}
+.noteTwoTrack{animation-direction:reverse}
+.noteTwoTrack :global(.hero-note){top:auto;bottom:-2%;animation-direction:reverse}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes counterOrbit{to{transform:translateX(-50%) rotate(-360deg)}}
+@media(prefers-reduced-motion:reduce){.noteTrack,.noteTrack :global(.hero-note){animation:none}}
