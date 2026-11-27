@@ -1,7 +1,5 @@
-.noteTrack{position:absolute;inset:0;animation:orbit 24s linear infinite}
-.noteTrack :global(.hero-note){top:-2%;left:50%;right:auto;bottom:auto;transform:translateX(-50%);white-space:nowrap;animation:counterOrbit 24s linear infinite}
-.noteTwoTrack{animation-direction:reverse}
-.noteTwoTrack :global(.hero-note){top:auto;bottom:-2%;animation-direction:reverse}
-@keyframes orbit{to{transform:rotate(360deg)}}
-@keyframes counterOrbit{to{transform:translateX(-50%) rotate(-360deg)}}
-@media(prefers-reduced-motion:reduce){.noteTrack,.noteTrack :global(.hero-note){animation:none}}
+.noteTrack{position:absolute;inset:0}
+.noteTrack :global(.hero-note){left:50%;top:-2%;right:auto;bottom:auto;transform:translate(-50%,-50%);white-space:nowrap;animation:labelOrbit 24s linear infinite}
+.noteTwoTrack :global(.hero-note){animation-direction:reverse}
+@keyframes labelOrbit{0%,100%{left:50%;top:-2%}12.5%{left:86.8%;top:13.2%}25%{left:102%;top:50%}37.5%{left:86.8%;top:86.8%}50%{left:50%;top:102%}62.5%{left:13.2%;top:86.8%}75%{left:-2%;top:50%}87.5%{left:13.2%;top:13.2%}}
+@media(prefers-reduced-motion:reduce){.noteTrack :global(.hero-note){animation:none}}
